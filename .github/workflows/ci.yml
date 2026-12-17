@@ -27,7 +27,7 @@ env:
 
 jobs:
   ci:
-    uses: qntx/workflows/.github/workflows/ci-bun.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-bun.yml@17df48621f924b8405a6b105e1cbe335563f37b6 # v3.1.0
     with:
       rust: true
       scripts: test:contract
@@ -35,7 +35,7 @@ jobs:
       contents: read
 
   rust:
-    uses: qntx/workflows/.github/workflows/ci-rust.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-rust.yml@17df48621f924b8405a6b105e1cbe335563f37b6 # v3.1.0
     permissions:
       contents: read
     with:
@@ -44,7 +44,7 @@ jobs:
       doc: true
 
   rust-minimal:
-    uses: qntx/workflows/.github/workflows/ci-rust.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-rust.yml@17df48621f924b8405a6b105e1cbe335563f37b6 # v3.1.0
     permissions:
       contents: read
     with:
