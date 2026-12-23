@@ -36,7 +36,7 @@
     "tag": "v0.4.0",
     "commit": "d7893c832f106dc941334ba8b91819243a3ba373",
     "immutable": false,
-    "description": "High-performance Nostr relay in Rust, for bare-metal servers and Cloudflare Workers.",
+    "description": "A stupidly fast Nostr relay in Rust",
     "assets": {
       "x86_64-unknown-linux-gnu": {
         "sha256": "d36f4a92972f79c1d2847f2fc45096d002b23c1ebc1f3dd3bf89ef2fa443e737",
